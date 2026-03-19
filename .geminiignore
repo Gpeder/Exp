@@ -1,0 +1,15 @@
+# Pastas do Flutter (as mais pesadas)
+.dart_tool/
+build/
+.pub-cache/
+.packages
+
+# Pastas do Android e iOS
+android/.gradle/
+android/app/build/
+ios/Pods/
+
+# Outros
+.git/
+.env
+*.lock
